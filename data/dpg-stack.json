@@ -1,0 +1,79 @@
+{
+  "country": "sierra-leone",
+  "stacks": [
+    {
+      "useCaseId": "procurement-to-payment",
+      "layers": [
+        {
+          "name": "Supplier and contract data",
+          "recommendedTools": ["Open Contracting Data Standard"],
+          "repositories": ["https://github.com/open-contracting"],
+          "countrySystems": ["eGP / NPPA"],
+          "owner": "National Public Procurement Authority",
+          "standardsToCheck": ["OCDS", "OpenAPI", "supplier identifiers"],
+          "validation": "Confirm which procurement events and supplier fields can be published, shared, or restricted."
+        },
+        {
+          "name": "Civil registration and identity checks",
+          "recommendedTools": ["OpenCRVS", "MOSIP"],
+          "repositories": ["https://github.com/opencrvs", "https://github.com/mosip"],
+          "countrySystems": ["CRVS / NCRA"],
+          "owner": "National Civil Registration Authority",
+          "standardsToCheck": ["minimal identity tokens", "consent or legal mandate", "audit logging"],
+          "validation": "Use yes/no validation responses where possible instead of copying identity records."
+        },
+        {
+          "name": "Agency data exchange",
+          "recommendedTools": ["X-Road"],
+          "repositories": ["https://github.com/nordic-institute/X-Road"],
+          "countrySystems": ["Government Service Bus"],
+          "owner": "MoCTI / DSTI",
+          "standardsToCheck": ["service registry", "signed messages", "data-sharing agreements"],
+          "validation": "Define which agencies can request supplier, contract, IFMIS, and payment-status services."
+        },
+        {
+          "name": "Payment status and reconciliation",
+          "recommendedTools": ["Mojaloop", "OpenFn"],
+          "repositories": ["https://github.com/mojaloop", "https://github.com/OpenFn"],
+          "countrySystems": ["IFMIS", "Temenos T24 / bank settlement paths"],
+          "owner": "Ministry of Finance and Bank of Sierra Leone",
+          "standardsToCheck": ["ISO 20022 alignment", "payment references", "reconciliation workflow"],
+          "validation": "Confirm whether payment initiated, settled, failed, or returned statuses can be exposed to suppliers."
+        }
+      ]
+    },
+    {
+      "useCaseId": "farmer-support",
+      "layers": [
+        {
+          "name": "Farmer registry",
+          "recommendedTools": ["OpenSPP", "ODK"],
+          "repositories": ["https://github.com/OpenSPP", "https://github.com/getodk"],
+          "countrySystems": ["Feed Salone farmer registry"],
+          "owner": "Ministry of Agriculture and Food Security",
+          "standardsToCheck": ["registry workflows", "offline data collection", "deduplication"],
+          "validation": "Confirm whether existing farmer records are complete enough before adding new enrollment."
+        },
+        {
+          "name": "Eligibility rules",
+          "recommendedTools": ["OpenFisca"],
+          "repositories": ["https://github.com/openfisca/openfisca-core"],
+          "countrySystems": ["Programme rules and subsidy policy"],
+          "owner": "Programme team",
+          "standardsToCheck": ["rules as code", "appeals", "versioned policy"],
+          "validation": "Keep eligibility logic reviewable and separate from farmer personal data."
+        },
+        {
+          "name": "Payment delivery",
+          "recommendedTools": ["Mojaloop", "OpenFn"],
+          "repositories": ["https://github.com/mojaloop", "https://github.com/OpenFn"],
+          "countrySystems": ["Bank and mobile-money settlement paths"],
+          "owner": "Payment operator and programme team",
+          "standardsToCheck": ["payment APIs", "reversal handling", "reconciliation"],
+          "validation": "Test failed payments, low-connectivity channels, and dispute handling."
+        }
+      ]
+    }
+  ]
+}
+

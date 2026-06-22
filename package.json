@@ -1,0 +1,20 @@
+{
+  "name": "aa4dpi-sierra-leone",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "AA4DPI country reference kit for Sierra Leone.",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "brief": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "aa4dpi",
+    "digital-public-infrastructure",
+    "sierra-leone",
+    "open-dpg"
+  ],
+  "license": "MIT"
+}
+

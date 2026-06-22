@@ -1,0 +1,23 @@
+[
+  {
+    "id": "supplier-payment-status",
+    "title": "Supplier payment status check",
+    "requester": "National Public Procurement Authority",
+    "provider": "Ministry of Finance / IFMIS and banking settlement path",
+    "purpose": "Show a supplier whether an approved invoice has moved from contract award to treasury approval and settlement.",
+    "inputFields": ["supplierId", "contractId", "invoiceId"],
+    "returnedFields": ["contractStatus", "paymentStatus", "lastUpdated", "nextAction"],
+    "safeguards": ["service contract", "purpose limitation", "audit log", "minimal response"]
+  },
+  {
+    "id": "farmer-eligibility-check",
+    "title": "Farmer eligibility and payment routing",
+    "requester": "Ministry of Agriculture and Food Security",
+    "provider": "Farmer registry, programme rules, and payment operator",
+    "purpose": "Check whether a farmer is eligible for support and route approved support through a traceable payment or voucher rail.",
+    "inputFields": ["farmerId", "programmeId", "district"],
+    "returnedFields": ["eligibilityStatus", "supportType", "paymentReference", "grievanceChannel"],
+    "safeguards": ["correction path", "appeal channel", "audit log", "field-level access control"]
+  }
+]
+

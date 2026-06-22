@@ -1,0 +1,101 @@
+{
+  "id": "sierra-leone",
+  "name": "Sierra Leone",
+  "cohort": 1,
+  "region": "West Africa",
+  "focus": "Data exchange for procurement-to-payment and farmer support",
+  "plainLanguageSummary": "Sierra Leone can show how DPI makes government delivery visible. The core idea is simple: when procurement, treasury, civil registration, banking, and farmer-support systems can exchange approved data, people can see whether a service has moved, stalled, or failed.",
+  "leadAgencies": [
+    {
+      "name": "MoCTI / DSTI",
+      "role": "Digital transformation lead, interoperability governance, technical safeguards, and service-bus coordination."
+    },
+    {
+      "name": "Ministry of Finance",
+      "role": "Fiscal backbone, IFMIS, recurrent-cost model, payment approvals, and sustainability anchor."
+    },
+    {
+      "name": "National Public Procurement Authority",
+      "role": "Procurement data, supplier records, contract awards, and eGP operating model."
+    },
+    {
+      "name": "National Civil Registration Authority",
+      "role": "Civil registration and minimal identity validation for approved services."
+    },
+    {
+      "name": "Bank of Sierra Leone",
+      "role": "Banking settlement, payment status, and coordination with financial institutions."
+    },
+    {
+      "name": "Ministry of Agriculture and Food Security",
+      "role": "Feed Salone farmer registry, farmer support services, subsidy targeting, and grievance paths."
+    }
+  ],
+  "systems": [
+    {
+      "name": "Government Service Bus / X-Road 7.7.1 environments",
+      "layer": "Data exchange",
+      "status": "mapped",
+      "note": "Secure agency-to-agency exchange through approved service contracts."
+    },
+    {
+      "name": "CRVS / NCRA",
+      "layer": "Civil registration",
+      "status": "mapped",
+      "note": "Minimal identity validation tokens should be preferred over copying raw identity data."
+    },
+    {
+      "name": "eGP / NPPA",
+      "layer": "Operations",
+      "status": "mapped",
+      "note": "Electronic procurement, supplier, award, and contract records."
+    },
+    {
+      "name": "IFMIS",
+      "layer": "Operations",
+      "status": "mapped",
+      "note": "Budget execution, treasury approval, and payment instruction."
+    },
+    {
+      "name": "Temenos T24 / bank settlement paths",
+      "layer": "Payments",
+      "status": "mapped",
+      "note": "Payment status and settlement confirmation for supplier and programme payments."
+    },
+    {
+      "name": "Feed Salone farmer registry",
+      "layer": "Registries",
+      "status": "mapped",
+      "note": "Farmer profiles, farm data, extension records, subsidy targeting, and grievance workflows."
+    }
+  ],
+  "readinessSignals": [
+    {
+      "id": "data-exchange",
+      "label": "strong signal",
+      "evidence": "The Government Service Bus and X-Road-style environments give Sierra Leone a concrete exchange layer to demonstrate."
+    },
+    {
+      "id": "procurement",
+      "label": "emerging signal",
+      "evidence": "eGP, IFMIS, and bank settlement paths can support a procurement-to-payment visibility flow, but service contracts and data fields need validation."
+    },
+    {
+      "id": "farmer-support",
+      "label": "emerging signal",
+      "evidence": "Feed Salone gives the country a visible farmer-support use case, but eligibility, grievance, and payment workflows need operational detail."
+    },
+    {
+      "id": "safeguards",
+      "label": "needs validation",
+      "evidence": "Cross-agency data-sharing agreements, public audit logs, and correction paths need to be made explicit."
+    }
+  ],
+  "validationQuestions": [
+    "Which agencies can legally request and provide each data service?",
+    "Which supplier payment status fields can be made visible without exposing sensitive banking data?",
+    "How will farmers correct registry errors or appeal eligibility decisions?",
+    "Who operates the service registry, audit log, and incident-response process?"
+  ]
+}
+

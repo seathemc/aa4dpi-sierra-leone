@@ -1,0 +1,41 @@
+[
+  {
+    "id": "procurement-to-payment",
+    "name": "Transparent procurement-to-payment",
+    "problem": "Small suppliers can win contracts and still wait months for payment because procurement, treasury, and banking systems do not share clear status.",
+    "outcome": "A supplier can be verified once, see contract and payment status, receive settlement through a trusted rail, and challenge delays or errors.",
+    "journey": [
+      "Supplier is registered and verified.",
+      "Contract award is published or logged by the procurement system.",
+      "Treasury confirms payment approval through IFMIS.",
+      "Banking rail confirms payment status.",
+      "Supplier sees a clear status and grievance path."
+    ],
+    "successMeasures": [
+      "Time from contract award to payment",
+      "Share of payment statuses visible to suppliers",
+      "Number of payment disputes resolved",
+      "Completeness of procurement and payment audit records"
+    ]
+  },
+  {
+    "id": "farmer-support",
+    "name": "Agriculture and farmer support",
+    "problem": "Farmers are often enrolled in disconnected programmes, making subsidies, insurance, extension, and payments slow to verify.",
+    "outcome": "A farmer can be registered once, verified across programmes, paid through trusted rails, and supported through a clear grievance path.",
+    "journey": [
+      "Farmer profile is created or verified in the farmer registry.",
+      "Eligibility is checked against programme rules.",
+      "Approved support is routed through a payment or voucher rail.",
+      "Extension or service delivery is logged.",
+      "Farmer can correct errors or raise a grievance."
+    ],
+    "successMeasures": [
+      "Share of farmers with verified records",
+      "Time from eligibility decision to payment or voucher",
+      "Failed or reversed payment rate",
+      "Grievance resolution time"
+    ]
+  }
+]
+
